@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidebound — every card floods its suit</title>
+<link rel="stylesheet" href="src/table.css">
+</head>
+<body>
+<div id="table">
+  <header id="topbar">
+    <div id="logo">TIDE<span>BOUND</span></div>
+    <div id="tide-banner" title="The flooded suit gets +3 next clash"></div>
+    <div id="duel-progress"></div>
+  </header>
+
+  <section id="foe-zone">
+    <div id="foe-portrait"></div>
+    <div class="zone-main">
+      <div id="foe-hud" class="hud"></div>
+      <div id="foe-hand" class="hand foe-hand"></div>
+    </div>
+    <div id="foe-deck" class="deck-pile"></div>
+  </section>
+
+  <section id="clash-zone">
+    <div id="intent-slot" class="clash-slot"></div>
+    <div id="clash-core">
+      <div id="clash-label">CLASH</div>
+      <div id="clash-math"></div>
+      <button id="clash-button" type="button">CLASH!</button>
+      <div id="turn-hint">Pick 1–2 cards (cost ≤ 4) · keys 1–6 · Enter = clash</div>
+    </div>
+    <div id="player-slot" class="clash-slot"></div>
+  </section>
+
+  <section id="player-zone">
+    <div id="player-deck" class="deck-pile"></div>
+    <div class="zone-main">
+      <div id="player-hud" class="hud"></div>
+      <div id="player-hand" class="hand player-hand"></div>
+    </div>
+    <div id="log-panel"><div id="log-title">TIDE LOG</div><div id="log-lines"></div></div>
+  </section>
+
+  <div id="overlay"></div>
+  <div id="fx-layer"></div>
+</div>
+<script type="module" src="src/game-state.js"></script>
+</body>
+</html>
